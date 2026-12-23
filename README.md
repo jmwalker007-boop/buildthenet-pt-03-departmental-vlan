@@ -1,8 +1,10 @@
+[Completion summary and commands](COMPLETION.md)
+
 # Departmental VLAN Network
 
 _Level: foundation — Enterprise Campus & LAN — VLANs · 802.1Q Trunking · Access Ports · Broadcast Domains_
 
-**Status: In progress.** A work-in-progress snapshot; the project is not complete.
+**Status: Verified.** Completed on 2026-12-23; every requirement was machine-checked against the network built in BuildTheNet and passed.
 
 Snapshot taken 2026-12-23. Built in a simulation — no physical or production equipment was involved.
 
@@ -29,7 +31,7 @@ VLANs are where most CCNA candidates first lose track of what is a trunk and wha
 
 ## Device configurations
 
-Running-configs as `show running-config` prints them in the BuildTheNet sandbox. Passwords, secrets, keys and SNMP communities are replaced with `<removed>`.
+Running-configs as `show running-config` prints them in the BuildTheNet sandbox. <removed>
 
 - [Router-1](configs/Router-1.txt)
 - [Switch-1](configs/Switch-1.txt)
