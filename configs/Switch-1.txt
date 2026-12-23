@@ -10,6 +10,8 @@ vlan 20
  name Engineering
 vlan 30
  name HR
+vlan 99
+ name Native
 !
 interface Fa0/1
  shutdown
@@ -18,12 +20,14 @@ interface Fa0/1
 !
 interface Fa0/2
  shutdown
- switchport trunk allowed vlan 10,20,30
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 10,20,30,99
  switchport mode trunk
 !
 interface Fa0/3
  shutdown
- switchport trunk allowed vlan 2,10,20,30
+ switchport trunk native vlan 99
+ switchport trunk allowed vlan 2,10,20,30,99
  switchport mode trunk
 !
 interface Fa0/4

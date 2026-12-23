@@ -21,7 +21,7 @@ VLANs are where most CCNA candidates first lose track of what is a trunk and wha
 | 1 | Create three VLANs with meaningful names for three departments. | Passed | Sandbox check |
 | 2 | Assign access ports to the right VLAN on both switches. | Passed | Sandbox check |
 | 3 | Trunk the inter-switch link and carry all three VLANs. | Passed | Sandbox check |
-| 4 | Set a non-default native VLAN on the trunk. | Not yet passing | Sandbox check |
+| 4 | Set a non-default native VLAN on the trunk. | Passed | Sandbox check |
 
 ## Topology
 
