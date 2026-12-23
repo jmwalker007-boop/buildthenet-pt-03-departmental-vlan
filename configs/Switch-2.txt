@@ -6,10 +6,16 @@ hostname Switch-2
 no ip routing
 vlan 10
  name Sales
+vlan 11
+vlan 12
 vlan 20
  name Engineering
+vlan 21
 vlan 30
  name HR
+vlan 110
+vlan 120
+vlan 201
 !
 interface Fa0/1
  no shutdown
@@ -17,27 +23,27 @@ interface Fa0/1
  switchport mode access
 !
 interface Fa0/2
- no shutdown
- switchport access vlan 20
- switchport mode access
+ shutdown
+ switchport trunk allowed vlan 10,20,30
+ switchport mode trunk
 !
 interface Fa0/3
- no shutdown
- switchport trunk allowed vlan 10,20,30
+ shutdown
+ switchport trunk allowed vlan 2,10,20,30
  switchport mode trunk
 !
 interface Fa0/4
  shutdown
- switchport access vlan 30
+ switchport access vlan 20
  switchport mode access
 !
 interface Fa0/5
- shutdown
- switchport access vlan 30
+ no shutdown
+ switchport access vlan 20
  switchport mode access
 !
 interface Fa0/6
- shutdown
+ no shutdown
  switchport access vlan 30
  switchport mode access
 !
