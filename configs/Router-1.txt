@@ -1,0 +1,25 @@
+Current configuration : 1842 bytes
+version 15.0
+service timestamps debug datetime msec
+service timestamps log datetime msec
+hostname Router-1
+!
+interface Gi0/0
+ no shutdown
+!
+interface Gi0/1
+ no shutdown
+!
+interface Gi0/2
+ no shutdown
+!
+interface Se0/0/0
+ no shutdown
+!
+interface Se0/0/1
+ no shutdown
+!
+interface Console
+ no shutdown
+ switchport mode access
+end
