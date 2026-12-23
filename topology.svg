@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="415" viewBox="0 0 580 415" role="img" aria-label="Topology: Departmental VLAN Network">
+<svg xmlns="http://www.w3.org/2000/svg" width="1436" height="838" viewBox="0 0 1436 838" role="img" aria-label="Topology: Departmental VLAN Network">
 <title>Topology: Departmental VLAN Network</title>
 <style>
 svg{color-scheme:light dark}
@@ -13,27 +13,63 @@ svg{color-scheme:light dark}
 .sub{font-size:10px;opacity:.65;letter-spacing:.06em}
 .port{font-size:9.5px;opacity:.85;paint-order:stroke;stroke:Canvas;stroke-width:3px;stroke-linejoin:round}
 </style>
-<rect class="bg" fill="none" x="0" y="0" width="580" height="415"/>
+<rect class="bg" fill="none" x="0" y="0" width="1436" height="838"/>
 <text class="t h" x="48" y="40">Departmental VLAN Network</text>
-<line class="ln" stroke="currentColor" x1="308.0" y1="115.0" x2="114.0" y2="344.0"/>
-<line class="ln" stroke="currentColor" x1="308.0" y1="115.0" x2="466.0" y2="341.0"/>
-<line class="ln" stroke="currentColor" x1="114.0" y1="344.0" x2="466.0" y2="341.0"/>
-<line class="ln" stroke="currentColor" x1="114.0" y1="344.0" x2="466.0" y2="341.0"/>
-<text class="t port" text-anchor="middle" x="269.2" y="163.8">Gi0/0</text>
-<text class="t port" text-anchor="middle" x="152.8" y="301.2">Fa0/1</text>
-<text class="t port" text-anchor="middle" x="339.6" y="163.2">Gi0/1</text>
-<text class="t port" text-anchor="middle" x="434.4" y="298.8">Fa0/1</text>
-<text class="t port" text-anchor="middle" x="195.8" y="346.3">Fa0/2</text>
-<text class="t port" text-anchor="middle" x="384.2" y="344.7">Fa0/2</text>
-<text class="t port" text-anchor="middle" x="195.8" y="346.3">Fa0/3</text>
-<text class="t port" text-anchor="middle" x="384.2" y="344.7">Fa0/3</text>
-<rect class="dev" fill="none" stroke="currentColor" rx="8" x="242.0" y="92.0" width="132" height="46"/>
-<text class="t lbl" text-anchor="middle" x="308.0" y="113.0">Router-1</text>
-<text class="t sub" text-anchor="middle" x="308.0" y="128.0">ROUTER</text>
-<rect class="dev" fill="none" stroke="currentColor" rx="8" x="48.0" y="321.0" width="132" height="46"/>
-<text class="t lbl" text-anchor="middle" x="114.0" y="342.0">Switch-1</text>
-<text class="t sub" text-anchor="middle" x="114.0" y="357.0">SWITCH</text>
-<rect class="dev" fill="none" stroke="currentColor" rx="8" x="400.0" y="318.0" width="132" height="46"/>
-<text class="t lbl" text-anchor="middle" x="466.0" y="339.0">Switch-2</text>
-<text class="t sub" text-anchor="middle" x="466.0" y="354.0">SWITCH</text>
+<line class="ln" stroke="currentColor" x1="707.3" y1="115.0" x2="311.8" y2="312.8"/>
+<line class="ln" stroke="currentColor" x1="707.3" y1="115.0" x2="1133.4" y2="301.6"/>
+<line class="ln" stroke="currentColor" x1="311.8" y1="312.8" x2="1133.4" y2="301.6"/>
+<line class="ln" stroke="currentColor" x1="311.8" y1="312.8" x2="1133.4" y2="301.6"/>
+<line class="ln" stroke="currentColor" x1="311.8" y1="312.8" x2="278.3" y2="740.3"/>
+<line class="ln" stroke="currentColor" x1="1133.4" y1="301.6" x2="1139.0" y2="684.6"/>
+<line class="ln" stroke="currentColor" x1="311.8" y1="312.8" x2="430.1" y2="764.0"/>
+<line class="ln" stroke="currentColor" x1="1133.4" y1="301.6" x2="1020.6" y2="766.8"/>
+<line class="ln" stroke="currentColor" x1="311.8" y1="312.8" x2="114.0" y2="638.6"/>
+<line class="ln" stroke="currentColor" x1="1133.4" y1="301.6" x2="1321.4" y2="628.9"/>
+<text class="t port" text-anchor="middle" x="628.2" y="157.6">Gi0/0</text>
+<text class="t port" text-anchor="middle" x="390.9" y="276.2">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="792.5" y="155.3">Gi0/1</text>
+<text class="t port" text-anchor="middle" x="1048.2" y="267.3">Fa0/1</text>
+<text class="t port" text-anchor="middle" x="476.1" y="313.5">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="969.1" y="306.8">Fa0/2</text>
+<text class="t port" text-anchor="middle" x="476.1" y="313.5">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="969.1" y="306.8">Fa0/3</text>
+<text class="t port" text-anchor="middle" x="305.1" y="401.3">Fa0/4</text>
+<text class="t port" text-anchor="middle" x="285.0" y="657.8">Eth0</text>
+<text class="t port" text-anchor="middle" x="1134.5" y="381.2">Fa0/4</text>
+<text class="t port" text-anchor="middle" x="1137.9" y="611.0">Eth0</text>
+<text class="t port" text-anchor="middle" x="335.4" y="406.0">Fa0/5</text>
+<text class="t port" text-anchor="middle" x="406.5" y="676.7">Eth0</text>
+<text class="t port" text-anchor="middle" x="1110.9" y="397.6">Fa0/5</text>
+<text class="t port" text-anchor="middle" x="1043.2" y="676.7">Eth0</text>
+<text class="t port" text-anchor="middle" x="272.2" y="380.9">Fa0/6</text>
+<text class="t port" text-anchor="middle" x="153.6" y="576.5">Eth0</text>
+<text class="t port" text-anchor="middle" x="1171.0" y="370.1">Fa0/6</text>
+<text class="t port" text-anchor="middle" x="1283.8" y="566.4">Eth0</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="641.3" y="92.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="707.3" y="113.0">Router-1</text>
+<text class="t sub" text-anchor="middle" x="707.3" y="128.0">ROUTER</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="245.8" y="289.8" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="311.8" y="310.8">Switch-1</text>
+<text class="t sub" text-anchor="middle" x="311.8" y="325.8">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1067.4" y="278.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1133.4" y="299.6">Switch-2</text>
+<text class="t sub" text-anchor="middle" x="1133.4" y="314.6">SWITCH</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="212.3" y="717.3" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="278.3" y="738.3">PC-1</text>
+<text class="t sub" text-anchor="middle" x="278.3" y="753.3">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1073.0" y="661.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1139.0" y="682.6">PC-2</text>
+<text class="t sub" text-anchor="middle" x="1139.0" y="697.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="364.1" y="741.0" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="430.1" y="762.0">PC-3</text>
+<text class="t sub" text-anchor="middle" x="430.1" y="777.0">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="954.6" y="743.8" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1020.6" y="764.8">PC-4</text>
+<text class="t sub" text-anchor="middle" x="1020.6" y="779.8">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="48.0" y="615.6" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="114.0" y="636.6">PC-5</text>
+<text class="t sub" text-anchor="middle" x="114.0" y="651.6">PC</text>
+<rect class="dev" fill="none" stroke="currentColor" rx="8" x="1255.4" y="605.9" width="132" height="46"/>
+<text class="t lbl" text-anchor="middle" x="1321.4" y="626.9">PC-6</text>
+<text class="t sub" text-anchor="middle" x="1321.4" y="641.9">PC</text>
 </svg>

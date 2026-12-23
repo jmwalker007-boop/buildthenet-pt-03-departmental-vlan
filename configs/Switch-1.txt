@@ -6,11 +6,13 @@ hostname Switch-1
 no ip routing
 vlan 2
 vlan 10
- name sales
+ name Sales
+vlan 13
 vlan 20
  name Engineering
 vlan 30
  name HR
+vlan 130
 !
 interface Fa0/1
  no shutdown
@@ -28,96 +30,98 @@ interface Fa0/3
  switchport mode trunk
 !
 interface Fa0/4
- no shutdown
+ shutdown
+ switchport access vlan 30
  switchport mode access
 !
 interface Fa0/5
- no shutdown
+ shutdown
+ switchport access vlan 130
  switchport mode access
 !
 interface Fa0/6
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/7
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/8
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/9
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/10
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/11
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/12
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/13
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/14
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/15
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/16
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/17
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/18
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/19
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/20
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/21
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/22
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/23
- no shutdown
+ shutdown
  switchport mode access
 !
 interface Fa0/24
- no shutdown
+ shutdown
  switchport trunk allowed vlan 10,20,30
  switchport mode trunk
 !
 interface Gi0/1
- no shutdown
+ shutdown
  switchport mode trunk
 !
 interface Gi0/2
- no shutdown
+ shutdown
  switchport mode trunk
 !
 interface Console
