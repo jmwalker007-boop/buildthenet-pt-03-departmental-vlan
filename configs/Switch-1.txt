@@ -7,12 +7,20 @@ no ip routing
 vlan 2
 vlan 10
  name Sales
+vlan 11
+vlan 12
 vlan 13
 vlan 20
  name Engineering
+vlan 21
+vlan 28
+vlan 29
 vlan 30
  name HR
+vlan 31
+vlan 120
 vlan 130
+vlan 301
 !
 interface Fa0/1
  no shutdown
@@ -36,11 +44,12 @@ interface Fa0/4
 !
 interface Fa0/5
  shutdown
- switchport access vlan 130
+ switchport access vlan 20
  switchport mode access
 !
 interface Fa0/6
  shutdown
+ switchport access vlan 28
  switchport mode access
 !
 interface Fa0/7
